@@ -162,8 +162,8 @@ section.smoke { background: var(--smoke); }
 }
 
 /* ---------- 01 Perfil ---------- */
-.profile { display: grid; grid-template-columns: 1.1fr .9fr; gap: 22px; }
-.facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.profile { display: grid; grid-template-columns: 1fr; gap: 22px; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .fact { background: var(--white); padding: 20px 22px; }
 .fact b { display: block; font-family: var(--font-head); font-size: 19px; line-height: 1.25; }
 .fact.wide { grid-column: 1 / -1; background: var(--navy); color: #fff; }
@@ -511,6 +511,7 @@ footer .brand { font-size: 17px; }
   .profile, .location, .mv, .two-lists, .smart-panel, .vs, .three, .values, .meaning, .concl, .stats, .foda, .cross, .an-intro, .an-take { grid-template-columns: 1fr; }
   .vs .arrow { transform: rotate(90deg); padding: 10px 0; }
   .palette { grid-template-columns: repeat(2, 1fr); }
+  .facts { grid-template-columns: repeat(2, 1fr); }
   .org-branches { grid-template-columns: 1fr; padding-top: 0; }
   .org-branches::before, .org-col::before { display: none; }
   .org-col { margin-top: 12px; }
