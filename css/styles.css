@@ -272,11 +272,13 @@ section.smoke { background: var(--smoke); }
 .smart-tabs { display: flex; gap: 10px; flex-wrap: wrap; }
 .tab-btn {
   font-family: var(--font-body); font-weight: 600; font-size: 15px; cursor: pointer;
-  padding: 10px 18px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--white); color: var(--ink);
-  transition: all .2s;
+  padding: 12px 20px; border-radius: 14px; border: 0; background: var(--white); color: var(--ink);
+  box-shadow: 0 1px 2px rgba(14, 26, 43, .08);
+  transition: background .2s, color .2s, transform .15s, box-shadow .2s;
 }
-.tab-btn:hover { border-color: var(--teal-dark); }
-.tab-btn[aria-selected="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.tab-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(14, 26, 43, .12); }
+.tab-btn:focus-visible { outline: 2px solid var(--teal-dark); outline-offset: 2px; }
+.tab-btn[aria-selected="true"] { background: var(--navy); color: #fff; }
 .smart-panel { display: none; grid-template-columns: 1fr 1fr; gap: 0; background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .smart-panel.on { display: grid; animation: fadeUp .45s ease; }
 .smart-panel .obj { padding: 40px; }
